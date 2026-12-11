@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "NVQ Course Finder",
+    "slug": "nvq-course-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nvqfinder",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "lk.nvqfinder.app"
+    },
+    "android": {
+      "package": "lk.nvqfinder.app"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
